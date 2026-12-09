@@ -1,5 +1,7 @@
 # Agent trace review
 
+> **This prototype grew into [celesta](https://github.com/svdesilva/celesta).** The trace format, schema validation and run summaries now lives in [`celesta.traces`](https://github.com/svdesilva/celesta/blob/main/src/celesta/traces.py), with tests, docs and a release. This repository is kept for reference and is no longer developed.
+
 Small toolkit for **reviewing agent runs like a product**: structured traces, schema validation, and a first-pass summary suitable for incident retros, model promotions, or weekly quality reviews.
 
 This is intentionally narrow. It does not try to be a full observability vendor. It defines a **portable object shape** so PMs and engineers can agree on what a “run” means.
